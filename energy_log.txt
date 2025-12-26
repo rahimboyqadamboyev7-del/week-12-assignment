@@ -1,0 +1,7 @@
+Heater,LivingRoom,8.5,5.0
+TV,LivingRoom,2.0,1.0
+Oven,Kitchen,4.0,0.5
+OldFreezer,Garage,6.0,7.0
+Lamp,Bedroom,0.5,0.5
+Error,Line,Missing,Data
+AC_Unit,Bedroom,5.0,8.0

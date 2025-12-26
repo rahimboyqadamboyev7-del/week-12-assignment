@@ -1,0 +1,12 @@
+ROOM ENERGY CONSUMPTION (kWh)
+-----------------------------
+LivingRoom: 16.5
+Kitchen: 4.5
+Garage: 13.0
+Bedroom: 14.0
+
+POWER HOGS (> 10 kWh)
+---------------------
+Heater (13.5 kWh)
+OldFreezer (13.0 kWh)
+AC_Unit (13.0 kWh)
